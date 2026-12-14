@@ -5979,6 +5979,33 @@ SWITCH_RETLUX_TS0012:
   info: Supported
   threads: https://github.com/romasku/tuya-zigbee-switch/pull/475
   store: https://www.alza.sk/retlux-rsh-302-smart-dvojtlacidlovy-podomietkovy-vypinac-d13119841.htm
+SWITCH_TUYA_09GTO2ZN_TS0013:
+  human_name: Tuya 3-gang wall switch (ZT3L, per-gang LEDs)
+  category: switch
+  power: mains
+  neutral: required
+  output: relay
+  device_type: router
+  stock_model_name: TS0013
+  stock_manufacturer_name: _TZ3000_09gto2zn
+  stock_converter_manufacturer: Tuya
+  stock_converter_model: TS0013
+  override_z2m_device: null
+  tuya_module: ZT3L
+  mcu_family: Telink
+  mcu: TLSR8258
+  config_str: 09gto2zn;TS0013-09G;SC3u;RC2;ID7;SC4u;RB4;ID2;SB5u;RC0;IB1;M;
+  alt_config_str: null
+  old_manufacturer_names: null
+  old_zb_models: null
+  stock_manufacturer_id: 4417
+  stock_image_type: 54179
+  firmware_image_type: 47119
+  build: yes
+  status: in_progress
+  info: Pinout traced by hand; PCB "2022-11-17 REV A0", 1 MB flash
+  threads: null
+  store: null
 SWITCH_TUYA_A_TS0001:
   human_name: Tuya 1-gang switch
   category: switch
