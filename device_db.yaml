@@ -5994,7 +5994,7 @@ SWITCH_TUYA_09GTO2ZN_TS0013:
   tuya_module: ZT3L
   mcu_family: Telink
   mcu: TLSR8258
-  config_str: 09gto2zn;TS0013-09G;SC3u;RC2;ID7;SC4u;RB4;ID2;SB5u;RC0;IB1;M;
+  config_str: 09gto2zn;TS0013-09G;SC3u;RC2;ID7;SB7u;RB4;ID2;SB5u;RC0;IB1;M;
   alt_config_str: null
   old_manufacturer_names: null
   old_zb_models: null
@@ -6003,7 +6003,7 @@ SWITCH_TUYA_09GTO2ZN_TS0013:
   firmware_image_type: 47119
   build: yes
   status: in_progress
-  info: Pinout traced by hand; PCB "2022-11-17 REV A0", 1 MB flash
+  info: Pinout traced by hand and tested on hardware; PCB "2022-11-17 REV A0", 1 MB flash
   threads: null
   store: null
 SWITCH_TUYA_A_TS0001:
