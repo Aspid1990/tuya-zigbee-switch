@@ -63,6 +63,12 @@ jobs:
         BOARD=$BOARD DEVICE_TYPE=end_device make board/build
         ls -l bin/end_device/${BOARD}_END_DEVICE/
 
+    - name: Regenerate ZHA quirk from device_db
+      run: |
+        source .venv/bin/activate
+        make tools/update_zha_quirk
+        grep -n "TS0013-09G" zha/switch_quirk.py || echo "WARNING: model not found in quirk"
+
     - name: Checksums
       run: find bin/router/${{ inputs.board }} bin/end_device/${{ inputs.board }}_END_DEVICE -type f -exec sha256sum {} \;
 
@@ -73,3 +79,4 @@ jobs:
         path: |
           bin/router/${{ inputs.board }}/
           bin/end_device/${{ inputs.board }}_END_DEVICE/
+          zha/switch_quirk.py
