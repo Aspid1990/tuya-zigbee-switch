@@ -6006,6 +6006,33 @@ SWITCH_TUYA_09GTO2ZN_TS0013:
   info: Pinout traced by hand and tested on hardware; PCB "2022-11-17 REV A0", 1 MB flash
   threads: null
   store: null
+SWITCH_TUYA_09GTO2ZN_TS0013_LATCHING:
+  human_name: Tuya 3-gang wall switch (ZT3L, latching relays)
+  category: switch
+  power: mains
+  neutral: required
+  output: relay_latching
+  device_type: router
+  stock_model_name: TS0013
+  stock_manufacturer_name: _TZ3000_09gto2zn
+  stock_converter_manufacturer: Tuya
+  stock_converter_model: TS0013
+  override_z2m_device: null
+  tuya_module: ZT3L
+  mcu_family: Telink
+  mcu: TLSR8258
+  config_str: 09gto2zn;TS0013-09GL;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;SB4u;RC0A0;IB1;LP10;M;
+  alt_config_str: null
+  old_manufacturer_names: null
+  old_zb_models: null
+  stock_manufacturer_id: 4417
+  stock_image_type: 54179
+  firmware_image_type: 47120
+  build: yes
+  status: in_progress
+  info: PCB "2022-09-15 REV A0" + power board "2022-09-16", FANHAR FH14L-1ATL-L2 latching relays; buttons and LEDs traced, relay coil pairs inferred from Zemismart TS0012
+  threads: null
+  store: null
 SWITCH_TUYA_A_TS0001:
   human_name: Tuya 1-gang switch
   category: switch
