@@ -6030,7 +6030,7 @@ SWITCH_TUYA_09GTO2ZN_TS0013_LATCHING:
   firmware_image_type: 47120
   build: yes
   status: in_progress
-  info: PCB "2022-09-15 REV A0" + power board "2022-09-16", FANHAR FH14L-1ATL-L2 latching relays; buttons and LEDs traced, relay coil pairs inferred from Zemismart TS0012
+  info: PCB "2022-09-15 REV A0" + power board "2022-09-16", FANHAR FH14L-1ATL-L2 latching relays; pinout traced and all gangs tested on hardware
   threads: null
   store: null
 SWITCH_TUYA_A_TS0001:
